@@ -1,0 +1,5 @@
+# app-ads.txt for Barn Out: Animal Escape (com.barnout.animal.escape)
+# Paste your exact publisher lines from LevelPlay Dashboard -> Setup -> app-ads.txt below
+# Example:
+# ironsrc.com, <YOUR_PUBLISHER_ID>, DIRECT, 0000000000000000
+# unity3d.com, <YOUR_UNITY_ORG_ID>, DIRECT, 96cabb5fbdde37a7
